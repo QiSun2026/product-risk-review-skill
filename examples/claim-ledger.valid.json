@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "product_name": "Illustrative Yield Note",
+  "review_date": "2026-07-30",
+  "evidence_boundary": "public",
+  "automated_launch_decision": "none",
+  "sources": [
+    {
+      "source_id": "SRC-PROTOCOL-001",
+      "title": "Illustrative protocol documentation",
+      "publisher": "Example protocol",
+      "scope": "protocol",
+      "scope_classified_by": "reviewer-example",
+      "declared_content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLAIM-001",
+      "proposed_claim": "The underlying protocol distributes variable yield.",
+      "controlled_statement": "The reviewed protocol documentation describes a variable yield mechanism.",
+      "route": "supported",
+      "subject_scope": "protocol",
+      "product_fact": false,
+      "citations": [
+        {
+          "source_id": "SRC-PROTOCOL-001",
+          "locator": "Mechanism section",
+          "excerpt": "Yield varies with the protocol mechanism."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLAIM-002",
+      "proposed_claim": "Customer principal is protected.",
+      "controlled_statement": "Principal protection remains unknown without controlling customer-product terms.",
+      "route": "unknown",
+      "subject_scope": "product",
+      "product_fact": true,
+      "citations": [],
+      "unknown_reason": "No controlling customer-product terms were supplied."
+    },
+    {
+      "claim_id": "CLAIM-003",
+      "proposed_claim": "The product is suitable for launch.",
+      "controlled_statement": "Final product approval requires accountable human review.",
+      "route": "human",
+      "subject_scope": "product",
+      "product_fact": true,
+      "citations": [],
+      "human_decision_required": true,
+      "human_question": "Do accountable Product Risk, Legal, and product owners approve the residual risks?"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "product_name": "Example complex product",
+  "review_date": "2026-07-30",
+  "evidence_boundary": "public",
+  "automated_launch_decision": "none",
+  "sources": [],
+  "claims": [
+    {
+      "claim_id": "CLAIM-001",
+      "proposed_claim": "Customer principal is protected.",
+      "controlled_statement": "Principal protection remains unknown without controlling customer-product terms.",
+      "route": "unknown",
+      "subject_scope": "product",
+      "product_fact": true,
+      "citations": [],
+      "unknown_reason": "No controlling customer-product terms were supplied."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Product Risk Review Lite"
+  short_description: "Evidence-first investment claim review"
+  default_prompt: "Use $product-risk-review-lite to review these product claims, preserve unknowns, and prepare a cited claim ledger for human decision."
+

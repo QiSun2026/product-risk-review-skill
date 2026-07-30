@@ -1,0 +1,27 @@
+# Release hashes
+
+## v0.1.1 candidate
+
+- Artifact: `product-risk-review-lite-v0.1.1.zip`
+- Bytes: `69241`
+- SHA-256: `a61f7762439d050a5708cb7cc29c78d1ad7109ff747d2267f3f1e380dd920f4d`
+- Format: stored ZIP entries, explicit Unix creator metadata, normalized LF
+  line endings, fixed timestamps, fixed permissions, and a sorted allowlist.
+- Status: technically cleared locally with limitations. The Owner selected a
+  clean-history replacement; publication still requires completion of that
+  replacement and green public Linux/Windows CI.
+
+The expected digest is checked by the test suite on both Linux and Windows CI.
+This digest attests only to byte-for-byte package identity.
+
+## v0.1.0 superseded record
+
+`v0.1.0` did not set ZIP creator-platform metadata. Identical source content
+therefore produced different central-directory bytes:
+
+- Windows SHA-256:
+  `e489597a7a0ad69ee498d3b7685de9c634b85a6c1c90156bf9f2547234b5c72c`
+- Linux SHA-256:
+  `b6c240297cee7d2450d71af87a3c9131b3e9940559294c4425ab1d91f6550ff8`
+
+Neither digest is claimed as a portable `v0.1.0` release identity.

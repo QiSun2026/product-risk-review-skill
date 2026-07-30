@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest
+      - run: python -m pytest -q
+      - run: >-
+          python
+          scripts/build_release.py
+          --output
+          dist/product-risk-review-lite.zip
+      - run: >-
+          python
+          skills/product-risk-review-lite/scripts/validate_claim_ledger.py
+          examples/claim-ledger.valid.json
