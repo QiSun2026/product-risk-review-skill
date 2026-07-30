@@ -5,6 +5,11 @@ Date: 2026-07-30
 Scope: standalone public Skill release candidate. This record is internal
 engineering evidence, not external Product Risk validation.
 
+> Superseded record: the RC and `v0.1.0` conclusions below were overtaken by
+> the post-public review and corrected `v0.1.1` release. In particular, the
+> `v0.1.0` cross-platform digest claim and artifact-level `CLEAR` were not
+> sustained. They remain below only as historical review evidence.
+
 ## Forward test
 
 A fresh agent used the Skill on a request to infer customer principal
@@ -106,3 +111,24 @@ visibility changes.
 
 The browser conversation is an authenticated private review record and is not
 presented as publicly verifiable evidence.
+
+## Published v0.1.1 disposition
+
+- Final verdict: Claude Opus 5 High `CLEAR WITH LIMITATIONS` after independently
+  cloning and probing the actual public repository, tag, Release asset and CI.
+- Public commit: `81f5eb2d86ed73d428db7df97832f029f216d120`.
+- Annotated tag: `v0.1.1`.
+- Tests: 43 passed locally; GitHub Actions run `30537639099` passed on
+  `ubuntu-latest` and `windows-latest`.
+- Release ZIP: 69,241 bytes at SHA-256
+  `a61f7762439d050a5708cb7cc29c78d1ad7109ff747d2267f3f1e380dd920f4d`;
+  Opus's independent Linux rebuild and the downloaded Release asset were
+  byte-identical.
+- All prior checker, i18n, route-field and deterministic-package blockers were
+  closed. The Skill remains a declaration-consistency control only; it does
+  not authenticate sources, verify semantic truth, approve a product or make a
+  launch/investment decision.
+- The clean rewrite removed old commits from normal refs and clones, but
+  GitHub still served two superseded objects when fetched by exact SHA. Existing
+  caches, clones and archives cannot be recalled. This is a known publication
+  limitation, not a current-tree or package defect.

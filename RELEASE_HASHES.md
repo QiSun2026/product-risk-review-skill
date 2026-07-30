@@ -1,16 +1,16 @@
 # Release hashes
 
-## v0.1.1 candidate
+## v0.1.1 candidate record — published release
 
 - Artifact: `product-risk-review-lite-v0.1.1.zip`
 - Bytes: `69241`
 - SHA-256: `a61f7762439d050a5708cb7cc29c78d1ad7109ff747d2267f3f1e380dd920f4d`
 - Format: stored ZIP entries, explicit Unix creator metadata, normalized LF
   line endings, fixed timestamps, fixed permissions, and a sorted allowlist.
-- Status: clean-history replacement completed. GitHub Actions run
-  `30537463448` reproduced the recorded bytes and SHA-256 on both
-  `ubuntu-latest` and `windows-latest`. The annotated `v0.1.1` tag is created
-  only after this publication record's CI is green.
+- Status: published release. Final GitHub Actions run `30537639099` reproduced
+  the recorded bytes and SHA-256 on both `ubuntu-latest` and
+  `windows-latest`. Annotated tag `v0.1.1` targets commit
+  `81f5eb2d86ed73d428db7df97832f029f216d120`.
 
 The expected digest is checked by the test suite on both Linux and Windows CI.
 This digest attests only to byte-for-byte package identity.
