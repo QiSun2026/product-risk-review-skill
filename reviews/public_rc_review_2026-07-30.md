@@ -1,4 +1,11 @@
-# Product Risk Review Lite RC review
+# RiskFirewall AI — Product Risk Review
+
+## Historical Public Lite RC review (v0.1.1)
+
+Current display descriptor: **Complex Instruments · Second Line**.
+
+`Product Risk Review Lite` below is a historical technical distribution label,
+not a separate product name.
 
 Date: 2026-07-30
 

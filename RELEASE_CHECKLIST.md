@@ -3,8 +3,11 @@
 - [x] Owner approved repository visibility and Apache-2.0 license.
 - [x] Release is generated from the fixed allowlist; scans are defense in depth,
       not the release boundary.
-- [x] No private case name, internal path, credential, personal data, completed
-      review or confidential source material appears within that allowlist.
+- [x] The public portfolio narrative may name only the verified
+      public-information Bybit case and controlled synthetic Pendle case. No
+      private case package, internal path, credential, personal data,
+      completed review or confidential source material appears within the
+      allowlist.
 - [x] `product-risk-review-lite` does not conflict with the private
       `product-risk-review` Skill.
 - [x] Unit tests pass.
@@ -12,10 +15,10 @@
 - [x] Duplicate-key, unregistered-source, protocol-to-product, unknown-closure
       and automated-decision attacks fail.
 - [x] Skill validator passes.
-- [x] Independent red team and Claude Opus review are recorded.
-- [x] Clean-install forward test passes.
-- [x] Release ZIP is generated from a fixed allowlist and its SHA-256 is
-      recorded.
+- [x] The published `v0.1.1` independent red team, Claude Opus review,
+      clean-install forward test and final ZIP digest remain recorded below.
+- [ ] The corresponding `v0.1.2` reviews, forward test and final digest must be
+      completed in the version-scoped checklist before publication.
 
 Publication does not establish product approval, source authenticity, model
 performance or external Product Risk validation.
@@ -54,3 +57,25 @@ performance or external Product Risk validation.
       LIMITATIONS`; accepted limitations are documented.
 - [x] Owner selected a clean-history replacement for `v0.1.1`; old public
       tags and reachable branch history must be removed during publication.
+
+## v0.1.2 candidate
+
+- [x] Human-visible branding is consistently
+      `RiskFirewall AI — Product Risk Review`.
+- [x] Descriptor is consistently `Complex Instruments · Second Line`.
+- [x] `$product-risk-review-lite`, repository paths and archive paths remain
+      technical compatibility identifiers rather than competing product names.
+- [x] English and Chinese public narratives preserve the same evidence,
+      human-decision and no-approval boundaries.
+- [x] Named case summaries disclose that Bybit is public-information only and
+      Pendle is controlled synthetic and not independently reproducible from
+      this Lite repository.
+- [x] No private evidence package, raw source capture, model output, reviewer
+      record, audit database, authenticated review URL or internal ledger is
+      included.
+- [x] Claim-ledger schema and validator logic are unchanged.
+- [ ] Full public tests, Skill validation, clean-install forward test and
+      independent red-team review pass.
+- [ ] Final ZIP digest is recorded and reproduced.
+- [ ] Claude Opus completes read-only review of the actual public candidate.
+- [ ] Owner-authorized public commit, tag and repository state are verified.

@@ -1,21 +1,55 @@
-# Product Risk Review Lite
+# RiskFirewall AI — Product Risk Review
 
-`product-risk-review-lite` is a public, evidence-first Codex Skill for
-reviewing claims about complex investment products.
+**Complex Instruments · Second Line**
 
-It helps an analyst:
+[中文说明](README.zh-CN.md) ·
+[Portfolio case study](PORTFOLIO_CASE_STUDY.md) ·
+[Release hashes](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
 
-- separate customer-product facts from protocol or underlying-instrument facts;
+RiskFirewall AI — Product Risk Review is an evidence-gated decision-input
+control for complex investment products. It tests whether a product claim has
+enough correctly scoped evidence to enter an accountable human decision.
+
+The public repository contains the installable **Public Lite Skill**. Its
+technical invocation remains `$product-risk-review-lite` for compatibility.
+The private implementation and historical project name remains
+`Product Risk Review Copilot`.
+
+`RiskFirewall AI` is a portfolio display name. It does not imply that every
+case uses a live model, that a product has been approved, or that the project
+operates a production blocking control.
+
+## The control flow
+
+`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
+
+The Skill helps an analyst:
+
+- separate customer-product facts from protocol or underlying-instrument
+  facts;
 - bind supported claims to exact evidence;
-- keep unsupported facts explicitly unknown;
-- suppress overstatement without deleting the original proposed claim; and
+- preserve unsupported or wrong-scope facts as explicit unknowns;
+- suppress overstatement without deleting the proposed claim; and
 - reserve severity, risk appetite, legal interpretation and approval for
   accountable humans.
 
-The public package is intentionally smaller than the private Product Risk
-Review Copilot. It does not contain private checked-case material, case
-registries, model outputs, reviewer records, live data integrations or launch
-logic.
+## Portfolio evidence
+
+The complete private workbench has been exercised against two deliberately
+different evidence contexts:
+
+| Case | Evidence context | Verified routing | Boundary |
+| --- | --- | --- | --- |
+| Bybit RWA Earn / PDO | Public-information outside-in review; `llm_used: false` | 3 supported, 6 suppressed, 2 unknown, 1 human | Public evidence does not establish Bybit internal controls, legal sign-off, risk acceptance or product approval. |
+| Pendle Earn / sUSDe | Controlled synthetic trial with a preserved operator-attested model output | 8 provisional, 1 blocked pending evidence, 1 human | Synthetic terms are not a live offering; no provider-attested run, independent human gold or eligible model-performance claim exists. |
+
+These are portfolio case summaries, not independently reproducible executions
+from this Lite repository. The full evidence packages, case registries, raw
+model output, reviewer records and audit chain remain private. The public Skill
+contains a generic declared-claim ledger and checker only.
+
+See [PORTFOLIO_CASE_STUDY.md](PORTFOLIO_CASE_STUDY.md) for the design,
+demonstrated controls and limitations.
 
 ## Install
 
@@ -34,59 +68,57 @@ claim ledger with explicit evidence gaps.
 
 ## Check a ledger
 
-The bundled validator uses only the Python standard library. Run the same
-one-line command in PowerShell, Command Prompt, bash, or zsh:
+The bundled validator uses only the Python standard library:
 
 ```text
 python skills/product-risk-review-lite/scripts/validate_claim_ledger.py examples/claim-ledger.valid.json
 ```
 
 The checker rejects duplicate JSON keys, unregistered Source IDs, scope
-mismatches, unknown properties and automated-decision fields. It checks the
-consistency of declared evidence metadata; it does not establish that a source
-is authentic, current, complete or legally controlling.
-
-The public and private Skills can coexist:
-
-- public: `$product-risk-review-lite`;
-- private full workbench: `$product-risk-review`.
-
-The Lite package does not reproduce or access the private workbench.
+mismatches, unknown properties and automated-decision fields. A valid result
+means only that the declared evidence metadata is internally consistent.
 
 ## Assurance boundary
 
-The checker is a declaration-consistency guardrail, not a semantic fact checker.
-It cannot prove that:
+The checker is a declaration-consistency guardrail, not a semantic fact
+checker. It cannot prove:
 
-- a source capture is authentic or that its declared SHA-256 was recorded
-  honestly;
-- a declared source scope matches its real legal or product authority;
-- natural-language wording contains no cleverly paraphrased approval,
-  protection or action claim; or
-- an analyst's conclusion is correct, complete or suitable for investment.
+- source authenticity, currentness, completeness or legal authority;
+- that a declared source scope is honest;
+- that natural-language wording contains no subtle overstatement;
+- reviewer identity, conclusion quality or investment suitability; or
+- product approval, launch readiness or production control effectiveness.
 
-An accountable operator must classify source scope and review every material
-product conclusion. `declared_content_sha256` is metadata, not an authenticated
-integrity result. Regex checks catch common unsafe wording but are not a
-semantic security boundary. Chinese customer/user terms are classified
-conservatively and may over-block a protocol-participant statement; resolve
-that case through accountable scope review, not by treating the validator as
-semantic truth.
+`declared_content_sha256` is metadata, not authenticated integrity evidence.
+Regex checks catch common unsafe wording but are not a semantic security
+boundary. An accountable human must classify source scope and review every
+material product conclusion.
 
-`schema_version: 1.0` identifies the ledger shape. Validator strictness follows
-the tagged Skill release and may become more fail-closed without changing that
-shape, so automated users should pin the release tag as well as the schema.
+The automated decision is always:
+
+```text
+automated_launch_decision: none
+```
+
+## Public/private split
+
+- Public display name: **RiskFirewall AI — Product Risk Review**
+- Descriptor: **Complex Instruments · Second Line**
+- Public technical Skill: `$product-risk-review-lite`
+- Private implementation compatibility name: `Product Risk Review Copilot`
+
+The two distributions are intentionally separate. Public does not import or
+access the private workbench.
 
 ## Status
 
-`v0.1.0` is retained as a superseded release record after post-public review
-found that its ZIP digest was host-platform dependent. `v0.1.1` is the
-cross-platform deterministic successor candidate. See
-[RELEASE_HASHES.md](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
-for the authoritative artifact record.
+`v0.1.2` is the bilingual portfolio-and-brand release candidate. It changes
+presentation and public documentation, not the claim-ledger schema or
+validator logic. `v0.1.1` remains the independently reproduced deterministic
+checker release until `v0.1.2` completes the publication gate.
 
-This package is a declaration-consistency control, not evidence
-authentication, investment advice, product approval or a launch decision.
+This project is not investment advice, evidence authentication, product
+approval or an automated launch decision.
 
 ## License
 

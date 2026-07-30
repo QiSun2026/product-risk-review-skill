@@ -3,7 +3,9 @@ name: product-risk-review-lite
 description: Prepare an evidence-first review of claims about complex investment products. Use when asked in English or Chinese to inspect product materials, separate protocol facts from customer-product facts, bind claims to sources, preserve unknowns, suppress unsupported guarantees, derive evidence requests or reverse-stress questions, and prepare a claim ledger for accountable human review. Do not use it to approve a product, set risk appetite, provide investment advice, or automate launch, buy, or sell decisions.
 ---
 
-# Product Risk Review Lite
+# RiskFirewall AI — Product Risk Review
+
+Public Lite Skill for **Complex Instruments · Second Line**.
 
 Prepare decision inputs for accountable Product Risk reviewers. Treat evidence
 controls as non-compensating gates: a high aggregate accuracy score never

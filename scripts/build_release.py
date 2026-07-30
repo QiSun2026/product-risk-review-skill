@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic, allowlisted Product Risk Review Lite ZIP."""
+"""Build a deterministic, allowlisted product-risk-review-lite ZIP."""
 
 from __future__ import annotations
 
@@ -14,7 +14,10 @@ BASE_FILES = (
     ".gitattributes",
     ".github/workflows/ci.yml",
     ".gitignore",
+    "PORTFOLIO_CASE_STUDY.md",
+    "PORTFOLIO_CASE_STUDY.zh-CN.md",
     "README.md",
+    "README.zh-CN.md",
     "RELEASE_CHECKLIST.md",
     "SECURITY.md",
     "examples/claim-ledger.valid.json",

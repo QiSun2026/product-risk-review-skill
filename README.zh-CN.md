@@ -1,0 +1,115 @@
+# RiskFirewall AI — Product Risk Review
+
+**Complex Instruments · Second Line**
+
+[English](README.md) ·
+[项目案例](PORTFOLIO_CASE_STUDY.zh-CN.md) ·
+[版本哈希](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
+
+RiskFirewall AI — Product Risk Review 是面向复杂投资产品的
+evidence-gated decision-input control：它检验一条产品 Claim 是否拥有
+范围正确、足以进入可问责人工决策的证据。
+
+本公开仓库提供可安装的 **Public Lite Skill**。为保持兼容，其技术调用名
+仍为 `$product-risk-review-lite`；Private 实施与历史兼容名称仍为
+`Product Risk Review Copilot`。
+
+`RiskFirewall AI` 是组合展示名，不代表每个案例都使用 live model，
+也不代表产品已经获批或系统已经成为生产环境的阻断控制。
+
+## 控制流程
+
+`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
+
+Public Lite Skill 可以帮助分析人员：
+
+- 区分客户产品事实与协议／底层工具事实；
+- 把有支持的 Claim 绑定到具体证据；
+- 将缺失或范围错误的事实明确保留为 unknown；
+- 拦截夸大陈述，同时保留原始 proposed claim；以及
+- 将严重性、风险偏好、法律判断和最终批准保留给可问责的人类。
+
+## 作品集证据
+
+完整的 Private workbench 已在两个刻意不同的证据环境中运行：
+
+| 案例 | 证据环境 | 已验证路由 | 边界 |
+| --- | --- | --- | --- |
+| Bybit RWA Earn / PDO | 公开资料外部视角审查；`llm_used: false` | 3 支持、6 拦截、2 未知、1 人工 | 公开资料不能证明 Bybit 内部控制、法律签署、风险接受或产品批准。 |
+| Pendle Earn / sUSDe | 使用保留的 operator-attested 模型输出进行受控模拟试验 | 8 暂定、1 等待证据而阻断、1 人工 | 模拟条款不是真实产品；不存在 provider-attested run、独立人工 gold 或合格模型表现结论。 |
+
+这些是作品集案例摘要，不能从本 Lite 仓库独立重跑。完整证据包、案例
+注册表、原始模型输出、Reviewer 记录和审计链继续保存在 Private。
+本公开 Skill 只包含通用的 declared-claim ledger 与结构检查器。
+
+设计、已验证控制与限制详见
+[PORTFOLIO_CASE_STUDY.zh-CN.md](PORTFOLIO_CASE_STUDY.zh-CN.md)。
+
+## 安装
+
+安装 Skill 目录：
+
+```text
+skills/product-risk-review-lite
+```
+
+调用方式：
+
+```text
+使用 $product-risk-review-lite 审查这些产品 Claims，生成包含明确证据
+缺口的 claim ledger。
+```
+
+## 检查 Ledger
+
+检查器只依赖 Python 标准库：
+
+```text
+python skills/product-risk-review-lite/scripts/validate_claim_ledger.py examples/claim-ledger.valid.json
+```
+
+它会拒绝重复 JSON key、未注册 Source ID、证据范围错配、未知字段和
+自动决策字段。通过只表示声明的证据元数据在结构上保持一致。
+
+## Assurance boundary
+
+检查器是 declaration-consistency guardrail，不是语义事实检查器。
+它不能证明：
+
+- 来源真实、最新、完整或具有法律控制力；
+- 声明的证据范围分类真实；
+- 自然语言不存在隐蔽的夸大；
+- Reviewer 身份、结论质量或投资适当性；或
+- 产品批准、上线就绪或生产控制有效性。
+
+`declared_content_sha256` 是声明元数据，不是经认证的完整性证明。
+正则检查可以拦截常见危险表述，但不是语义安全边界。所有重大产品
+结论仍必须由可问责的人类审核。
+
+自动决策始终为：
+
+```text
+automated_launch_decision: none
+```
+
+## 公开／私有版本映射
+
+- 公开展示名：**RiskFirewall AI — Product Risk Review**
+- Descriptor：**Complex Instruments · Second Line**
+- 公开技术 Skill：`$product-risk-review-lite`
+- Private 实施兼容名称：`Product Risk Review Copilot`
+
+两个版本保持独立；Public 不导入或访问 Private workbench。
+
+## 状态
+
+`v0.1.2` 是双语作品集与品牌版本候选，只改变展示和公开文档，不改变
+claim-ledger schema 或 validator 逻辑。在 `v0.1.2` 完成发布闸门前，
+`v0.1.1` 仍是已经独立复现的确定性检查器版本。
+
+本项目不构成投资建议、证据认证、产品批准或自动上线决定。
+
+## 许可证
+
+Copyright 2026 QiSun2026。使用
+[Apache License, Version 2.0](LICENSE)，并参见 [NOTICE](NOTICE)。

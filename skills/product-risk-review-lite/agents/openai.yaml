@@ -1,5 +1,4 @@
 interface:
-  display_name: "Product Risk Review Lite"
-  short_description: "Evidence-first investment claim review"
+  display_name: "RiskFirewall AI — Product Risk Review"
+  short_description: "Complex instruments · second-line evidence control"
   default_prompt: "Use $product-risk-review-lite to review these product claims, preserve unknowns, and prepare a cited claim ledger for human decision."
-
