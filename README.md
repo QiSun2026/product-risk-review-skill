@@ -112,10 +112,9 @@ access the private workbench.
 
 ## Status
 
-`v0.1.2` is the bilingual portfolio-and-brand release candidate. It changes
+`v0.1.2` is the current bilingual portfolio-and-brand release. It changes
 presentation and public documentation, not the claim-ledger schema or
-validator logic. `v0.1.1` remains the independently reproduced deterministic
-checker release until `v0.1.2` completes the publication gate.
+validator logic. `v0.1.1` remains the prior deterministic checker release.
 
 This project is not investment advice, evidence authentication, product
 approval or an automated launch decision.

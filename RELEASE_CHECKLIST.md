@@ -17,8 +17,8 @@
 - [x] Skill validator passes.
 - [x] The published `v0.1.1` independent red team, Claude Opus review,
       clean-install forward test and final ZIP digest remain recorded below.
-- [ ] The corresponding `v0.1.2` reviews, forward test and final digest must be
-      completed in the version-scoped checklist before publication.
+- [x] The corresponding `v0.1.2` reviews, forward test and final digest are
+      recorded in the version-scoped checklist below.
 
 Publication does not establish product approval, source authenticity, model
 performance or external Product Risk validation.
@@ -58,7 +58,7 @@ performance or external Product Risk validation.
 - [x] Owner selected a clean-history replacement for `v0.1.1`; old public
       tags and reachable branch history must be removed during publication.
 
-## v0.1.2 candidate
+## v0.1.2 release
 
 - [x] Human-visible branding is consistently
       `RiskFirewall AI — Product Risk Review`.
@@ -74,8 +74,11 @@ performance or external Product Risk validation.
       record, audit database, authenticated review URL or internal ledger is
       included.
 - [x] Claim-ledger schema and validator logic are unchanged.
-- [ ] Full public tests, Skill validation, clean-install forward test and
+- [x] Full public tests, Skill validation, clean-install forward test and
       independent red-team review pass.
-- [ ] Final ZIP digest is recorded and reproduced.
-- [ ] Claude Opus completes read-only review of the actual public candidate.
-- [ ] Owner-authorized public commit, tag and repository state are verified.
+- [x] Final ZIP digest is recorded and independently reproduced.
+- [x] Claude Opus 5 High completes read-only review of public candidate
+      `e706b1c` with verdict `CLEAR WITH LIMITATIONS` and no blocker.
+- [x] Owner-authorized public commit, annotated `v0.1.2` tag and repository
+      state are verified as publication actions and recorded in the private
+      Project Ledger.

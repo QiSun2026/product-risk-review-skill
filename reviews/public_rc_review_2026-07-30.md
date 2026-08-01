@@ -139,3 +139,36 @@ presented as publicly verifiable evidence.
   GitHub still served two superseded objects when fetched by exact SHA. Existing
   caches, clones and archives cannot be recalled. This is a known publication
   limitation, not a current-tree or package defect.
+
+## Public v0.1.2 release review
+
+Date: 2026-08-01
+
+This section is internal engineering evidence, not external Product Risk
+validation, independent audit or third-party assurance.
+
+- Reviewed candidate: public commit
+  `e706b1c16e6675cd36de7c206dd87f624e3482e7`.
+- Read-only reviewer: Claude Opus 5 High in an Owner-visible conversation.
+- Verdict: `CLEAR WITH LIMITATIONS`; no blocking finding.
+- Independently reproduced: 45 public tests; deterministic 86,620-byte ZIP at
+  SHA-256
+  `704e82f989ddb0e550415ce7c1fc34f11e6ac50ccd892b7561c79a7078feec25`;
+  valid declared ledger with `automated_launch_decision: none`; clean-install
+  validator and 37 packaged tests.
+- Adversarial checks: 14 protocol-to-product, unknown-closure, approval,
+  route-field, duplicate-key, schema and i18n attacks were rejected.
+- Scope checks: no private evidence package, reviewer identity, authenticated
+  review URL, audit database, credential or private Project Ledger was found
+  in the public tree, history or release ZIP.
+- Reviewer limitation: the reviewer could not independently query the GitHub
+  check-run API because of rate limiting. The MD separately verified candidate
+  GitHub Actions run `30559118675` as successful before publication.
+- Accepted limitations: the checker establishes declaration consistency only;
+  it does not authenticate sources, verify semantic truth, validate Bybit
+  internally, turn the Pendle synthetic case into a real product validation,
+  or establish model performance or production adoption.
+- Deferred non-blocking wording advice: replace `Verified routing` with
+  `Recorded routing` and further centralize the review-scope disclaimer in a
+  future documentation-only release. Neither changes the current control or
+  publication boundary.

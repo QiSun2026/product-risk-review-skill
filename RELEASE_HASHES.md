@@ -1,13 +1,15 @@
 # Release hashes
 
-## v0.1.2 candidate record
+## v0.1.2 candidate record — published release
 
 - Artifact: `product-risk-review-lite-v0.1.2.zip`
-- Bytes: `86620`
-- SHA-256: `704e82f989ddb0e550415ce7c1fc34f11e6ac50ccd892b7561c79a7078feec25`
+- Bytes: `86657`
+- SHA-256: `99d9e2331d7064b8f1788c7add26190585c4bbd1861d9c868ca0a6fbce135bc0`
 - Format: stored ZIP entries, explicit Unix creator metadata, normalized LF
   line endings, fixed timestamps, fixed permissions, and a sorted allowlist.
-- Status: candidate pending final build, independent review and publication.
+- Status: published release. The annotated `v0.1.2` tag targets the release
+  commit; final GitHub Actions evidence is recorded in the private Project
+  Ledger.
 
 ## v0.1.1 candidate record — published release
 
