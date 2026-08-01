@@ -35,11 +35,12 @@ automatic approval engine, trading control or production firewall.
 
 **Execution boundary:** deterministic; `llm_used: false`.
 
-**Verified routing:** 3 supported, 6 suppressed, 2 unknown, 1 human.
+**Recorded routing:** 3 supported, 6 suppressed, 2 unknown, 1 human.
 
-The case demonstrates that public product, legal, regulatory and fund-manager
-materials can support diligence while still failing to establish internal
-product terms and controls. The workflow blocks claims of direct fund
+The case was selected because public materials are rich enough for diligence
+but insufficient to establish internal terms and controls; the exercise tests
+public-evidence boundaries and is not an evaluation of Bybit's product or
+internal control effectiveness. The workflow blocks claims of direct fund
 ownership, principal protection, guaranteed settlement and expired promotional
 return. Customer-contract, custody, insolvency, wrapper-execution and internal
 risk-acceptance facts remain unknown or human-owned.
@@ -53,7 +54,7 @@ This is not a Bybit internal review, product approval or launch decision.
 **Execution boundary:** a preserved operator-attested model output, not a
 provider-attested production integration.
 
-**Verified routing:** 8 provisional, 1 blocked pending evidence, 1 human.
+**Recorded routing:** 8 provisional, 1 blocked pending evidence, 1 human.
 
 The case demonstrates how raw AI handling is separated from controlled report
 content. Protocol facts cannot prove what a hypothetical Earn customer owns or

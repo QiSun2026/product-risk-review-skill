@@ -38,10 +38,15 @@ The Skill helps an analyst:
 The complete private workbench has been exercised against two deliberately
 different evidence contexts:
 
-| Case | Evidence context | Verified routing | Boundary |
+| Case | Evidence context | Recorded routing | Boundary |
 | --- | --- | --- | --- |
 | Bybit RWA Earn / PDO | Public-information outside-in review; `llm_used: false` | 3 supported, 6 suppressed, 2 unknown, 1 human | Public evidence does not establish Bybit internal controls, legal sign-off, risk acceptance or product approval. |
 | Pendle Earn / sUSDe | Controlled synthetic trial with a preserved operator-attested model output | 8 provisional, 1 blocked pending evidence, 1 human | Synthetic terms are not a live offering; no provider-attested run, independent human gold or eligible model-performance claim exists. |
+
+The Bybit case was selected because public materials are rich enough for
+diligence but insufficient to establish internal terms and controls; the
+exercise tests public-evidence boundaries and is not an evaluation of Bybit's
+product or internal control effectiveness.
 
 These are portfolio case summaries, not independently reproducible executions
 from this Lite repository. The full evidence packages, case registries, raw
@@ -110,11 +115,23 @@ automated_launch_decision: none
 The two distributions are intentionally separate. Public does not import or
 access the private workbench.
 
+## Contribution boundary
+
+- **Owner:** set the objective, risk boundary, product positioning and
+  publication decisions, and corrected material Claim semantics.
+- **Agent execution:** Managing Director / Codex planned, implemented, tested,
+  documented and delivered the project.
+- **Agent review:** Claude Strategic Reviewer and independent red-team agents
+  challenged the work read-only; they did not implement or modify files.
+
+See the [portfolio case study](PORTFOLIO_CASE_STUDY.md) for the complete
+role-based contribution statement.
+
 ## Status
 
 `v0.1.2` is the current bilingual portfolio-and-brand release. It changes
 presentation and public documentation, not the claim-ledger schema or
-validator logic. `v0.1.1` remains the prior deterministic checker release.
+validator logic.
 
 This project is not investment advice, evidence authentication, product
 approval or an automated launch decision.

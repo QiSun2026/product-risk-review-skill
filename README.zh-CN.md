@@ -33,10 +33,13 @@ Public Lite Skill 可以帮助分析人员：
 
 完整的 Private workbench 已在两个刻意不同的证据环境中运行：
 
-| 案例 | 证据环境 | 已验证路由 | 边界 |
+| 案例 | 证据环境 | 已记录路由 | 边界 |
 | --- | --- | --- | --- |
 | Bybit RWA Earn / PDO | 公开资料外部视角审查；`llm_used: false` | 3 支持、6 拦截、2 未知、1 人工 | 公开资料不能证明 Bybit 内部控制、法律签署、风险接受或产品批准。 |
 | Pendle Earn / sUSDe | 使用保留的 operator-attested 模型输出进行受控模拟试验 | 8 暂定、1 等待证据而阻断、1 人工 | 模拟条款不是真实产品；不存在 provider-attested run、独立人工 gold 或合格模型表现结论。 |
+
+选择 Bybit 案例，是因为公开资料足以支持尽调，但不足以确定内部条款和
+控制；本练习检验公开证据边界，并非对 Bybit 产品或内部控制有效性的评价。
 
 这些是作品集案例摘要，不能从本 Lite 仓库独立重跑。完整证据包、案例
 注册表、原始模型输出、Reviewer 记录和审计链继续保存在 Private。
@@ -101,11 +104,21 @@ automated_launch_decision: none
 
 两个版本保持独立；Public 不导入或访问 Private workbench。
 
+## 贡献边界
+
+- **Owner：**确定目标、风险边界、产品定位和公开决策，并修正重大 Claim
+  语义。
+- **Agent 执行：**Managing Director / Codex 负责规划、实施、测试、文档和
+  项目交付。
+- **Agent 复核：**Claude Strategic Reviewer 与独立红队 Agent 仅进行只读
+  质询和复核，不实施或修改文件。
+
+完整的角色贡献说明见[项目案例](PORTFOLIO_CASE_STUDY.zh-CN.md)。
+
 ## 状态
 
 `v0.1.2` 是当前双语作品集与品牌版本，只改变展示和公开文档，不改变
-claim-ledger schema 或 validator 逻辑。`v0.1.1` 是此前的确定性检查器
-版本。
+claim-ledger schema 或 validator 逻辑。
 
 本项目不构成投资建议、证据认证、产品批准或自动上线决定。
 

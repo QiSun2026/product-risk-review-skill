@@ -1,5 +1,14 @@
 # Release hashes
 
+## Current main documentation snapshot — not a tagged release
+
+- Artifact: local deterministic rebuild only; no GitHub Release asset.
+- Bytes: `88150`
+- SHA-256: `50699fa301c3ac95bc723c9f99ee940c678c870b5f79bfac741799fada7c848a`
+- Scope: post-`v0.1.2` public-surface wording and contribution disclosure.
+- Status: untagged documentation snapshot. It does not move or replace the
+  immutable `v0.1.2` tag or Release asset recorded below.
+
 ## v0.1.2 candidate record — published release
 
 - Artifact: `product-risk-review-lite-v0.1.2.zip`

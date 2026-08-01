@@ -13,8 +13,8 @@ SPEC = importlib.util.spec_from_file_location("build_release", SCRIPT)
 assert SPEC and SPEC.loader
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
-EXPECTED_HASH_PATTERN = re.compile(
-    r"## v0\.1\.2 candidate.*?SHA-256: "
+CURRENT_MAIN_HASH_PATTERN = re.compile(
+    r"## Current main documentation snapshot.*?SHA-256: "
     r"`([0-9a-f]{64})`",
     re.DOTALL,
 )
@@ -82,15 +82,28 @@ def test_release_normalizes_windows_line_endings(tmp_path: Path) -> None:
     assert alternate_size == canonical_size
 
 
-def test_release_matches_recorded_v012_digest(tmp_path: Path) -> None:
+def test_current_main_matches_recorded_documentation_snapshot_digest(
+    tmp_path: Path,
+) -> None:
     record = (ROOT / "RELEASE_HASHES.md").read_text(encoding="utf-8")
-    match = EXPECTED_HASH_PATTERN.search(record)
+    match = CURRENT_MAIN_HASH_PATTERN.search(record)
     assert match is not None
 
     digest, size = MODULE.build_release(ROOT, tmp_path / "release.zip")
 
     assert digest == match.group(1)
     assert f"- Bytes: `{size}`" in record
+
+
+def test_v012_release_record_remains_immutable() -> None:
+    record = (ROOT / "RELEASE_HASHES.md").read_text(encoding="utf-8")
+
+    assert "- Bytes: `86657`" in record
+    assert (
+        "- SHA-256: "
+        "`99d9e2331d7064b8f1788c7add26190585c4bbd1861d9c868ca0a6fbce135bc0`"
+        in record
+    )
 
 
 def test_public_tree_has_no_private_path_or_authenticated_chat_record() -> None:
