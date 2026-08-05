@@ -6,6 +6,26 @@
 [Portfolio case study](PORTFOLIO_CASE_STUDY.md) ·
 [Release hashes](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
 
+## RiskFirewall AI family
+
+RiskFirewall AI is a portfolio family built around one governance method, not
+one shared runtime:
+
+`Declared boundary → constrained or deterministic execution → fail-closed evidence gate → traceable review package → accountable human decision`
+
+It governs whether evidence may advance to accountable human review. It does
+not approve, reject, execute, deploy or certify the underlying product, model,
+transaction or control.
+
+| Project | Control object | Role |
+| --- | --- | --- |
+| **[Product Risk Review](https://github.com/QiSun2026/product-risk-review-skill)** | Complex investment products and their claims | Second-line evidence review |
+| **[Model Risk Review](https://github.com/QiSun2026/riskfirewall-model-risk-review)** | Models and AI decision systems | Developer-built, second-line-style review |
+| **[Risk Control Assurance](https://github.com/QiSun2026/crypto-audit-analytics-monitor-demo)** | Transactions, processes and AI actions | Third-line assurance prototype |
+
+The repositories share this method and human-authority boundary. They do not
+claim a common engine, common data model or production deployment.
+
 RiskFirewall AI — Product Risk Review is an evidence-gated decision-input
 control for complex investment products. It tests whether a product claim has
 enough correctly scoped evidence to enter an accountable human decision.
@@ -131,7 +151,9 @@ role-based contribution statement.
 
 `v0.1.2` is the current bilingual portfolio-and-brand release. It changes
 presentation and public documentation, not the claim-ledger schema or
-validator logic.
+validator logic. The current `main` documentation also aligns this repository
+with the RiskFirewall AI family contract; the immutable `v0.1.2` release
+artifact is unchanged.
 
 This project is not investment advice, evidence authentication, product
 approval or an automated launch decision.
