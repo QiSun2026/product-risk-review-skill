@@ -93,6 +93,19 @@ python skills/product-risk-review-lite/scripts/validate_claim_ledger.py examples
 它会拒绝重复 JSON key、未注册 Source ID、证据范围错配、未知字段和
 自动决策字段。通过只表示声明的证据元数据在结构上保持一致。
 
+## 验证全新克隆
+
+公开验收套件与 Skill 调用分开，只依赖 `pytest`。在一个新的 clone 中运行：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q --basetemp .pytest-tmp
+```
+
+该套件验证公开的检查器和发布包完整性；不会访问 Private workbench、原始案例
+材料或本地缓存。仓库内的临时目录已被 Git 忽略，避免复用全局 pytest 工作目录。
+
 ## Assurance boundary
 
 检查器是 declaration-consistency guardrail，不是语义事实检查器。

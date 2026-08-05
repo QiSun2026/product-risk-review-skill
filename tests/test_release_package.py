@@ -107,7 +107,14 @@ def test_v012_release_record_remains_immutable() -> None:
 
 
 def test_public_tree_has_no_private_path_or_authenticated_chat_record() -> None:
-    excluded_parts = {".git", ".pytest_cache", "__pycache__", "dist"}
+    excluded_parts = {
+        ".git",
+        ".pytest_cache",
+        ".pytest-tmp",
+        ".venv",
+        "__pycache__",
+        "dist",
+    }
     forbidden = (
         "claude" + ".ai/chat/",
         "C:" + "\\Users\\",

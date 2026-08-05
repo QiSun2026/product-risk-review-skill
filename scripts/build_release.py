@@ -19,6 +19,7 @@ BASE_FILES = (
     "README.md",
     "README.zh-CN.md",
     "RELEASE_CHECKLIST.md",
+    "requirements-dev.txt",
     "SECURITY.md",
     "examples/claim-ledger.valid.json",
     "scripts/build_release.py",

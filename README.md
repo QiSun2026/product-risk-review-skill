@@ -103,6 +103,22 @@ The checker rejects duplicate JSON keys, unregistered Source IDs, scope
 mismatches, unknown properties and automated-decision fields. A valid result
 means only that the declared evidence metadata is internally consistent.
 
+## Verify a fresh clone
+
+The public acceptance suite is separate from the Skill invocation and uses
+only `pytest`. From a new clone, create an isolated environment and run:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q --basetemp .pytest-tmp
+```
+
+The suite exercises the public validator and release-package integrity checks;
+it does not access the private workbench, raw case materials or local caches.
+The repository-local temporary directory is ignored by Git and avoids reusing a
+global pytest workspace.
+
 ## Assurance boundary
 
 The checker is a declaration-consistency guardrail, not a semantic fact
