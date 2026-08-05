@@ -6,6 +6,25 @@
 [项目案例](PORTFOLIO_CASE_STUDY.zh-CN.md) ·
 [版本哈希](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
 
+## RiskFirewall AI 项目家族
+
+RiskFirewall AI 是共享同一治理方法的作品集项目家族，不是一个共享运行
+引擎：
+
+`声明边界 → 受约束或确定性执行 → 失败即关闭的证据闸门 → 可追溯审查包 → 可问责人工决策`
+
+它只管理证据是否可以进入可问责的人工审查；它不批准、拒绝、执行、
+部署或认证底层产品、模型、交易或控制。
+
+| 项目 | 控制对象 | 角色 |
+| --- | --- | --- |
+| **[Product Risk Review](https://github.com/QiSun2026/product-risk-review-skill)** | 复杂投资产品及其 Claims | 二线证据审查 |
+| **[Model Risk Review](https://github.com/QiSun2026/riskfirewall-model-risk-review)** | 模型与 AI 决策系统 | 开发者构建的二线式审查 |
+| **[Risk Control Assurance](https://github.com/QiSun2026/crypto-audit-analytics-monitor-demo)** | 交易、流程与 AI Actions | 三线 Assurance 原型 |
+
+三个仓库共享这套方法与人工责任边界，但不声称共享同一引擎、数据模型或
+生产部署。
+
 RiskFirewall AI — Product Risk Review 是面向复杂投资产品的
 evidence-gated decision-input control：它检验一条产品 Claim 是否拥有
 范围正确、足以进入可问责人工决策的证据。
@@ -118,7 +137,8 @@ automated_launch_decision: none
 ## 状态
 
 `v0.1.2` 是当前双语作品集与品牌版本，只改变展示和公开文档，不改变
-claim-ledger schema 或 validator 逻辑。
+claim-ledger schema 或 validator 逻辑。当前 `main` 文档也完成了
+RiskFirewall AI 项目家族合同对齐；不可变的 `v0.1.2` 发布产物没有改变。
 
 本项目不构成投资建议、证据认证、产品批准或自动上线决定。
 
