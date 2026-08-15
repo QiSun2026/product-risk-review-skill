@@ -6,6 +6,33 @@
 [Portfolio case study](PORTFOLIO_CASE_STUDY.md) ·
 [Release hashes](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
 
+This project checks whether claims about a complex investment product have
+enough evidence, from the right scope, to enter accountable human review. When
+support is missing or comes from the wrong layer, the ledger keeps the gap
+visible instead of treating the claim as accepted.
+
+The public repository packages this control as the installable **Public Lite
+Skill**. Its technical invocation remains `$product-risk-review-lite` for
+compatibility; the private implementation and historical project name remain
+`Product Risk Review Copilot`.
+
+**Start here:** read the [portfolio case study](PORTFOLIO_CASE_STUDY.md), or
+[run the bundled validator](#check-a-ledger) against the example claim ledger.
+
+## The control flow
+
+`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
+
+The Skill helps an analyst:
+
+- separate customer-product facts from protocol or underlying-instrument
+  facts;
+- bind supported claims to exact evidence;
+- preserve unsupported or wrong-scope facts as explicit unknowns;
+- suppress overstatement without deleting the proposed claim; and
+- reserve severity, risk appetite, legal interpretation and approval for
+  accountable humans.
+
 ## RiskFirewall AI family
 
 RiskFirewall AI is a portfolio family built around one governance method, not
@@ -26,32 +53,9 @@ transaction or control.
 The repositories share this method and human-authority boundary. They do not
 claim a common engine, common data model or production deployment.
 
-RiskFirewall AI — Product Risk Review is an evidence-gated decision-input
-control for complex investment products. It tests whether a product claim has
-enough correctly scoped evidence to enter an accountable human decision.
-
-The public repository contains the installable **Public Lite Skill**. Its
-technical invocation remains `$product-risk-review-lite` for compatibility.
-The private implementation and historical project name remains
-`Product Risk Review Copilot`.
-
 `RiskFirewall AI` is a portfolio display name. It does not imply that every
 case uses a live model, that a product has been approved, or that the project
 operates a production blocking control.
-
-## The control flow
-
-`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
-
-The Skill helps an analyst:
-
-- separate customer-product facts from protocol or underlying-instrument
-  facts;
-- bind supported claims to exact evidence;
-- preserve unsupported or wrong-scope facts as explicit unknowns;
-- suppress overstatement without deleting the proposed claim; and
-- reserve severity, risk appetite, legal interpretation and approval for
-  accountable humans.
 
 ## Portfolio evidence
 

@@ -6,6 +6,29 @@
 [项目案例](PORTFOLIO_CASE_STUDY.zh-CN.md) ·
 [版本哈希](https://github.com/QiSun2026/product-risk-review-skill/blob/main/RELEASE_HASHES.md)
 
+这个项目检查复杂投资产品的 Claim 是否有范围正确、足以进入可问责人工
+审查的证据。证据缺失或来自错误层级时，Ledger 会明确保留缺口，而不是把
+Claim 当成已经成立。
+
+公开仓库将这套控制打包为可安装的 **Public Lite Skill**。为保持兼容，
+技术调用名仍为 `$product-risk-review-lite`；Private 实施与历史项目名仍为
+`Product Risk Review Copilot`。
+
+**从这里开始：**阅读[项目案例](PORTFOLIO_CASE_STUDY.zh-CN.md)，或使用
+[内置检查器](#检查-ledger)检查示例 Claim Ledger。
+
+## 控制流程
+
+`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
+
+Public Lite Skill 可以帮助分析人员：
+
+- 区分客户产品事实与协议／底层工具事实；
+- 把有支持的 Claim 绑定到具体证据；
+- 将缺失或范围错误的事实明确保留为 unknown；
+- 拦截夸大陈述，同时保留原始 proposed claim；以及
+- 将严重性、风险偏好、法律判断和最终批准保留给可问责的人类。
+
 ## RiskFirewall AI 项目家族
 
 RiskFirewall AI 是共享同一治理方法的作品集项目家族，不是一个共享运行
@@ -25,28 +48,8 @@ RiskFirewall AI 是共享同一治理方法的作品集项目家族，不是一�
 三个仓库共享这套方法与人工责任边界，但不声称共享同一引擎、数据模型或
 生产部署。
 
-RiskFirewall AI — Product Risk Review 是面向复杂投资产品的
-evidence-gated decision-input control：它检验一条产品 Claim 是否拥有
-范围正确、足以进入可问责人工决策的证据。
-
-本公开仓库提供可安装的 **Public Lite Skill**。为保持兼容，其技术调用名
-仍为 `$product-risk-review-lite`；Private 实施与历史兼容名称仍为
-`Product Risk Review Copilot`。
-
 `RiskFirewall AI` 是组合展示名，不代表每个案例都使用 live model，
 也不代表产品已经获批或系统已经成为生产环境的阻断控制。
-
-## 控制流程
-
-`Product Reality → Evidence Gate → Break Scenarios → Exception Queue → Human Decision Record`
-
-Public Lite Skill 可以帮助分析人员：
-
-- 区分客户产品事实与协议／底层工具事实；
-- 把有支持的 Claim 绑定到具体证据；
-- 将缺失或范围错误的事实明确保留为 unknown；
-- 拦截夸大陈述，同时保留原始 proposed claim；以及
-- 将严重性、风险偏好、法律判断和最终批准保留给可问责的人类。
 
 ## 作品集证据
 

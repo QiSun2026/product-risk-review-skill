@@ -3,8 +3,8 @@
 ## Current main documentation snapshot — not a tagged release
 
 - Artifact: local deterministic rebuild only; no GitHub Release asset.
-- Bytes: `92023`
-- SHA-256: `5eb3288b21f606e9101b72fda4e49a86d1f1d9ab621cfab4aa90f28efcf5f24f`
+- Bytes: `92420`
+- SHA-256: `f41212b3fb7a9716a0f47cdfbb508d080ce12cf8c2f84d31675452216a774c3f`
 - Scope: post-`v0.1.2` public-surface wording, contribution disclosure and
   RiskFirewall AI family-contract alignment.
 - Status: untagged documentation snapshot. It does not move or replace the
